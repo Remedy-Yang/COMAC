@@ -1,0 +1,92 @@
+{
+  "template": "Type9",
+  "dent_count": 0,
+  "seed": 20365217,
+  "type_id": "Type9",
+  "has_dent": false,
+  "surface_size_m": [
+    1.78,
+    1.34
+  ],
+  "reserved_free_zones_xy": [
+    [
+      -0.75,
+      0.75,
+      0.24,
+      0.53
+    ],
+    [
+      -0.75,
+      0.75,
+      -0.53,
+      -0.23
+    ]
+  ],
+  "note": "Real-photo-inspired procedural structural template. No dent; approximate normal skin; not production aerospace CAD. Validate any future dent injection against nearby objects.",
+  "geometry": {
+    "global_wave": 0.0032345809697691425,
+    "phase": 4.511340061715291
+  },
+  "paint_base_rgb": [
+    0.4976733033061476,
+    0.504137437807375,
+    0.47756380974964835
+  ],
+  "camera": {
+    "location": [
+      -0.06360899657011032,
+      1.1578950881958008,
+      2.402614116668701
+    ],
+    "lens_mm": 44.03752136230469,
+    "matrix_world": [
+      [
+        -0.992118775844574,
+        -0.12490960955619812,
+        -0.009898494929075241,
+        -0.06360899657011032
+      ],
+      [
+        0.10920576006174088,
+        -0.9007084965705872,
+        0.4204739034175873,
+        1.1578950881958008
+      ],
+      [
+        -0.06143689155578613,
+        0.4160790741443634,
+        0.9072506427764893,
+        2.402614116668701
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "tilt_degrees": 24.871856819401238,
+    "roll_rad": -0.14659751114257996
+  },
+  "lighting": {
+    "main_power_w": 172.6775399160049,
+    "main_position": [
+      -1.0508826445561796,
+      0.8831254783133624,
+      1.194315493673781
+    ]
+  },
+  "render": {
+    "device": "OPTIX",
+    "samples": 24,
+    "size": 900,
+    "exposure_ev": -0.95,
+    "light_scale": 0.88,
+    "view_transform": "AgX"
+  },
+  "blender_version": "5.2.1 LTS",
+  "template_description_zh": "铰链与控制面连接 (Control Surface Hinge)",
+  "geometry_seed": 20365180,
+  "structural_variant": 0,
+  "view_index": 0
+}

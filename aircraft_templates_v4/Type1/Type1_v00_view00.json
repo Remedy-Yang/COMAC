@@ -1,0 +1,86 @@
+{
+  "template": "Type1",
+  "dent_count": 0,
+  "seed": 20261161,
+  "type_id": "Type1",
+  "has_dent": false,
+  "surface_size_m": [
+    1.78,
+    1.34
+  ],
+  "reserved_free_zones_xy": [
+    [
+      -0.74,
+      0.74,
+      -0.52,
+      0.52
+    ]
+  ],
+  "note": "Real-photo-inspired procedural structural template. No dent; approximate normal skin; not production aerospace CAD. Validate any future dent injection against nearby objects.",
+  "geometry": {
+    "global_wave": 0.0032773480923169937,
+    "phase": 4.243150162985423
+  },
+  "paint_base_rgb": [
+    0.5022600425435916,
+    0.5730812957923622,
+    0.5645566947971196
+  ],
+  "camera": {
+    "location": [
+      -0.5813694000244141,
+      -0.3807019591331482,
+      2.4086999893188477
+    ],
+    "lens_mm": 48.65164566040039,
+    "matrix_world": [
+      [
+        0.5046423077583313,
+        0.8314799070358276,
+        -0.23233015835285187,
+        -0.5813694000244141
+      ],
+      [
+        -0.8630158305168152,
+        0.4786075949668884,
+        -0.16167375445365906,
+        -0.3807019591331482
+      ],
+      [
+        -0.02323349565267563,
+        0.28209203481674194,
+        0.9591059684753418,
+        2.4086999893188477
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "tilt_degrees": 16.442146429642058,
+    "roll_rad": -0.08217601146854639
+  },
+  "lighting": {
+    "main_power_w": 142.19540647626832,
+    "main_position": [
+      -0.9716993093771654,
+      0.7168015346245313,
+      1.4182135247460765
+    ]
+  },
+  "render": {
+    "device": "OPTIX",
+    "samples": 24,
+    "size": 900,
+    "exposure_ev": -0.95,
+    "light_scale": 0.88,
+    "view_transform": "AgX"
+  },
+  "blender_version": "5.2.1 LTS",
+  "template_description_zh": "平整喷漆蒙皮 (Plain Painted Skin)",
+  "geometry_seed": 20261124,
+  "structural_variant": 0,
+  "view_index": 0
+}

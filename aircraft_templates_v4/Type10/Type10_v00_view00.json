@@ -1,0 +1,92 @@
+{
+  "template": "Type10",
+  "dent_count": 0,
+  "seed": 20378224,
+  "type_id": "Type10",
+  "has_dent": false,
+  "surface_size_m": [
+    1.78,
+    1.34
+  ],
+  "reserved_free_zones_xy": [
+    [
+      -0.77,
+      -0.32,
+      0.06,
+      0.52
+    ],
+    [
+      0.43,
+      0.77,
+      -0.45,
+      0.3
+    ]
+  ],
+  "note": "Real-photo-inspired procedural structural template. No dent; approximate normal skin; not production aerospace CAD. Validate any future dent injection against nearby objects.",
+  "geometry": {
+    "global_wave": 0.003618117954245751,
+    "phase": 3.305519768416753
+  },
+  "paint_base_rgb": [
+    0.5272228380220438,
+    0.5401579522823307,
+    0.5206902184434707
+  ],
+  "camera": {
+    "location": [
+      -0.6593956351280212,
+      0.4237167537212372,
+      2.2938895225524902
+    ],
+    "lens_mm": 46.35618591308594,
+    "matrix_world": [
+      [
+        -0.6243897676467896,
+        0.734460711479187,
+        -0.26590389013290405,
+        -0.6593956351280212
+      ],
+      [
+        -0.7809160947799683,
+        -0.5945911407470703,
+        0.19139331579208374,
+        0.4237167537212372
+      ],
+      [
+        -0.01753322221338749,
+        0.32715266942977905,
+        0.944808840751648,
+        2.2938895225524902
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "tilt_degrees": 19.12450182642431,
+    "roll_rad": -0.05354157418323739
+  },
+  "lighting": {
+    "main_power_w": 176.565948023471,
+    "main_position": [
+      -1.2975970581433798,
+      0.9649928319385204,
+      1.156891455139103
+    ]
+  },
+  "render": {
+    "device": "OPTIX",
+    "samples": 24,
+    "size": 900,
+    "exposure_ev": -0.95,
+    "light_scale": 0.88,
+    "view_transform": "AgX"
+  },
+  "blender_version": "5.2.1 LTS",
+  "template_description_zh": "转角与异形连接 (Oblique Corner Joint)",
+  "geometry_seed": 20378187,
+  "structural_variant": 0,
+  "view_index": 0
+}

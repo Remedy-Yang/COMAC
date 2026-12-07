@@ -1,0 +1,86 @@
+{
+  "template": "Type8",
+  "dent_count": 0,
+  "seed": 20352210,
+  "type_id": "Type8",
+  "has_dent": false,
+  "surface_size_m": [
+    1.78,
+    1.34
+  ],
+  "reserved_free_zones_xy": [
+    [
+      -0.12,
+      0.77,
+      -0.33,
+      0.25
+    ]
+  ],
+  "note": "Real-photo-inspired procedural structural template. No dent; approximate normal skin; not production aerospace CAD. Validate any future dent injection against nearby objects.",
+  "geometry": {
+    "global_wave": 0.003413775401984117,
+    "phase": 3.490643536932741
+  },
+  "paint_base_rgb": [
+    0.5360418215822853,
+    0.5479056796302608,
+    0.5504758432457444
+  ],
+  "camera": {
+    "location": [
+      -0.048760510981082916,
+      0.685747504234314,
+      2.2031471729278564
+    ],
+    "lens_mm": 49.407508850097656,
+    "matrix_world": [
+      [
+        -0.9883019328117371,
+        0.14861638844013214,
+        -0.034241143614053726,
+        -0.048760510981082916
+      ],
+      [
+        -0.15185998380184174,
+        -0.9382603168487549,
+        0.31081533432006836,
+        0.685747504234314
+      ],
+      [
+        0.014065143652260303,
+        0.31237924098968506,
+        0.9498533606529236,
+        2.2031471729278564
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "tilt_degrees": 18.221765468861783,
+    "roll_rad": 0.044995607762963435
+  },
+  "lighting": {
+    "main_power_w": 125.47719448570838,
+    "main_position": [
+      -1.262869105904158,
+      0.5224896334698603,
+      1.2388427168119365
+    ]
+  },
+  "render": {
+    "device": "OPTIX",
+    "samples": 24,
+    "size": 900,
+    "exposure_ev": -0.95,
+    "light_scale": 0.88,
+    "view_transform": "AgX"
+  },
+  "blender_version": "5.2.1 LTS",
+  "template_description_zh": "翼面边缘与大曲率过渡 (Wing Leading Edge)",
+  "geometry_seed": 20352173,
+  "structural_variant": 0,
+  "view_index": 0
+}
