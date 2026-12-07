@@ -1,0 +1,86 @@
+{
+  "template": "Type3",
+  "dent_count": 0,
+  "seed": 20287175,
+  "type_id": "Type3",
+  "has_dent": false,
+  "surface_size_m": [
+    1.78,
+    1.34
+  ],
+  "reserved_free_zones_xy": [
+    [
+      -0.72,
+      0.69,
+      -0.53,
+      -0.17899735522565946
+    ]
+  ],
+  "note": "Real-photo-inspired procedural structural template. No dent; approximate normal skin; not production aerospace CAD. Validate any future dent injection against nearby objects.",
+  "geometry": {
+    "global_wave": 0.0026226910843417366,
+    "phase": 6.031755610930111
+  },
+  "paint_base_rgb": [
+    0.49011278013779325,
+    0.5599614428266513,
+    0.5361579929691553
+  ],
+  "camera": {
+    "location": [
+      0.5950953364372253,
+      0.8072630167007446,
+      2.222212791442871
+    ],
+    "lens_mm": 43.14887619018555,
+    "matrix_world": [
+      [
+        -0.8703814148902893,
+        -0.4237852096557617,
+        0.25068363547325134,
+        0.5950953364372253
+      ],
+      [
+        0.4883807897567749,
+        -0.8077905774116516,
+        0.3300887644290924,
+        0.8072630167007446
+      ],
+      [
+        0.06261314451694489,
+        0.4097321927547455,
+        0.9100544452667236,
+        2.222212791442871
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "tilt_degrees": 24.487113024010394,
+    "roll_rad": 0.15164156243379712
+  },
+  "lighting": {
+    "main_power_w": 116.34315374168048,
+    "main_position": [
+      -1.2426676237185608,
+      0.9563381462070797,
+      1.2884217403596496
+    ]
+  },
+  "render": {
+    "device": "OPTIX",
+    "samples": 24,
+    "size": 900,
+    "exposure_ev": -0.95,
+    "light_scale": 0.88,
+    "view_transform": "AgX"
+  },
+  "blender_version": "5.2.1 LTS",
+  "template_description_zh": "单接缝与板边 (Single Seam)",
+  "geometry_seed": 20287138,
+  "structural_variant": 0,
+  "view_index": 0
+}

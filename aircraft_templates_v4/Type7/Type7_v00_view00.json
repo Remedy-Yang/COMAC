@@ -1,0 +1,86 @@
+{
+  "template": "Type7",
+  "dent_count": 0,
+  "seed": 20339203,
+  "type_id": "Type7",
+  "has_dent": false,
+  "surface_size_m": [
+    1.78,
+    1.34
+  ],
+  "reserved_free_zones_xy": [
+    [
+      -0.38128209465377183,
+      0.44310301373517347,
+      -0.1649224384511649,
+      0.24764518944619401
+    ]
+  ],
+  "note": "Real-photo-inspired procedural structural template. No dent; approximate normal skin; not production aerospace CAD. Validate any future dent injection against nearby objects.",
+  "geometry": {
+    "global_wave": 0.002084773465270357,
+    "phase": 3.179454726980072
+  },
+  "paint_base_rgb": [
+    0.5764652356564517,
+    0.6378959522490718,
+    0.6247807821453599
+  ],
+  "camera": {
+    "location": [
+      -0.8377984166145325,
+      -0.5137348771095276,
+      2.3066813945770264
+    ],
+    "lens_mm": 47.68975830078125,
+    "matrix_world": [
+      [
+        0.5988072156906128,
+        0.7319223284721375,
+        -0.32514554262161255,
+        -0.8377984166145325
+      ],
+      [
+        -0.799655020236969,
+        0.5689592361450195,
+        -0.19193027913570404,
+        -0.5137348771095276
+      ],
+      [
+        0.04451650753617287,
+        0.37493351101875305,
+        0.9259822368621826,
+        2.3066813945770264
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "tilt_degrees": 22.183063754481516,
+    "roll_rad": 0.11817880967617987
+  },
+  "lighting": {
+    "main_power_w": 164.03866569937082,
+    "main_position": [
+      -0.9324106953578022,
+      0.5655906581830152,
+      1.2646433547102731
+    ]
+  },
+  "render": {
+    "device": "OPTIX",
+    "samples": 24,
+    "size": 900,
+    "exposure_ev": -0.95,
+    "light_scale": 0.88,
+    "view_transform": "AgX"
+  },
+  "blender_version": "5.2.1 LTS",
+  "template_description_zh": "检修盖板与螺钉 (Access Panel)",
+  "geometry_seed": 20339166,
+  "structural_variant": 0,
+  "view_index": 0
+}

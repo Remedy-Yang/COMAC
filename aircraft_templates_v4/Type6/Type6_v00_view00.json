@@ -1,0 +1,92 @@
+{
+  "template": "Type6",
+  "dent_count": 0,
+  "seed": 20326196,
+  "type_id": "Type6",
+  "has_dent": false,
+  "surface_size_m": [
+    1.78,
+    1.34
+  ],
+  "reserved_free_zones_xy": [
+    [
+      -0.7,
+      0.7,
+      -0.54,
+      -0.07523743567534957
+    ],
+    [
+      -0.7,
+      0.7,
+      0.24476256432465043,
+      0.53
+    ]
+  ],
+  "note": "Real-photo-inspired procedural structural template. No dent; approximate normal skin; not production aerospace CAD. Validate any future dent injection against nearby objects.",
+  "geometry": {
+    "global_wave": 0.001827023143032592,
+    "phase": 3.660220052383536
+  },
+  "paint_base_rgb": [
+    0.5221578892353089,
+    0.5758714839896835,
+    0.5440682253720579
+  ],
+  "camera": {
+    "location": [
+      -0.45879092812538147,
+      -0.2919405996799469,
+      2.413649320602417
+    ],
+    "lens_mm": 47.55863571166992,
+    "matrix_world": [
+      [
+        0.6444219350814819,
+        0.7455217242240906,
+        -0.17005202174186707,
+        -0.45879092812538147
+      ],
+      [
+        -0.7646312713623047,
+        0.6304945945739746,
+        -0.13347521424293518,
+        -0.2919405996799469
+      ],
+      [
+        0.007708210032433271,
+        0.2160414457321167,
+        0.9763537645339966,
+        2.413649320602417
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "tilt_degrees": 12.484699324652698,
+    "roll_rad": 0.03566406267081273
+  },
+  "lighting": {
+    "main_power_w": 148.5274569530389,
+    "main_position": [
+      -1.1336489232184983,
+      0.7933384538070065,
+      1.2937241255089185
+    ]
+  },
+  "render": {
+    "device": "OPTIX",
+    "samples": 24,
+    "size": 900,
+    "exposure_ev": -0.95,
+    "light_scale": 0.88,
+    "view_transform": "AgX"
+  },
+  "blender_version": "5.2.1 LTS",
+  "template_description_zh": "搭接板与铆接接头 (Riveted Lap Joint)",
+  "geometry_seed": 20326159,
+  "structural_variant": 0,
+  "view_index": 0
+}
